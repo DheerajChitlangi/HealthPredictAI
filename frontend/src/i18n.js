@@ -1,0 +1,126 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+
+const resources = {
+  en: {
+    translation: {
+      appName: "MediPredict AI",
+      tagline: "Your Smart Health Companion",
+      symptomAnalyzer: "Symptom Analyzer",
+      healthRiskPredictor: "Health Risk Predictor",
+      consultRecommender: "Find Doctor",
+      describeSymptoms: "Describe your symptoms...",
+      analyzeSymptoms: "Analyze Symptoms",
+      useVoice: "Use Voice",
+      analyzing: "Analyzing...",
+      results: "Results",
+      confidence: "Confidence",
+      severity: "Severity",
+      recommendations: "Recommendations",
+      consultDoctor: "Consult Doctor",
+      enterDetails: "Enter Your Health Details",
+      age: "Age",
+      gender: "Gender",
+      male: "Male",
+      female: "Female",
+      other: "Other",
+      weight: "Weight (kg)",
+      height: "Height (cm)",
+      bloodPressure: "Blood Pressure",
+      systolic: "Systolic",
+      diastolic: "Diastolic",
+      bloodSugar: "Blood Sugar (mg/dL)",
+      cholesterol: "Cholesterol (mg/dL)",
+      smoking: "Do you smoke?",
+      alcohol: "Do you consume alcohol?",
+      exercise: "Exercise (days/week)",
+      familyHistory: "Family History",
+      diabetes: "Diabetes",
+      hypertension: "Hypertension",
+      heartDisease: "Heart Disease",
+      predictRisk: "Predict Risk",
+      predicting: "Predicting...",
+      riskAssessment: "Risk Assessment",
+      diabetesRisk: "Diabetes Risk",
+      hypertensionRisk: "Hypertension Risk",
+      cardiacRisk: "Cardiac Risk",
+      overallRisk: "Overall Risk",
+      bmi: "BMI",
+      healthTips: "Health Tips",
+      emergencyContacts: "Emergency Contacts",
+      onlineDoctors: "Available Online Doctors",
+      nearbyClinics: "Nearby Clinics",
+      bookConsultation: "Book Consultation",
+      call: "Call",
+      yes: "Yes",
+      no: "No"
+    }
+  },
+  hi: {
+    translation: {
+      appName: "मेडीप्रेडिक्ट AI",
+      tagline: "आपका स्मार्ट स्वास्थ्य साथी",
+      symptomAnalyzer: "लक्षण विश्लेषक",
+      healthRiskPredictor: "स्वास्थ्य जोखिम भविष्यवक्ता",
+      consultRecommender: "डॉक्टर खोजें",
+      describeSymptoms: "अपने लक्षण बताएं...",
+      analyzeSymptoms: "लक्षणों का विश्लेषण करें",
+      useVoice: "आवाज़ का उपयोग करें",
+      analyzing: "विश्लेषण हो रहा है...",
+      results: "परिणाम",
+      confidence: "विश्वास",
+      severity: "गंभीरता",
+      recommendations: "सिफारिशें",
+      consultDoctor: "डॉक्टर से परामर्श लें",
+      enterDetails: "अपने स्वास्थ्य विवरण दर्ज करें",
+      age: "आयु",
+      gender: "लिंग",
+      male: "पुरुष",
+      female: "महिला",
+      other: "अन्य",
+      weight: "वजन (किलो)",
+      height: "ऊंचाई (सेमी)",
+      bloodPressure: "रक्तचाप",
+      systolic: "सिस्टोलिक",
+      diastolic: "डायस्टोलिक",
+      bloodSugar: "रक्त शर्करा (mg/dL)",
+      cholesterol: "कोलेस्ट्रॉल (mg/dL)",
+      smoking: "क्या आप धूम्रपान करते हैं?",
+      alcohol: "क्या आप शराब पीते हैं?",
+      exercise: "व्यायाम (दिन/सप्ताह)",
+      familyHistory: "पारिवारिक इतिहास",
+      diabetes: "मधुमेह",
+      hypertension: "उच्च रक्तचाप",
+      heartDisease: "हृदय रोग",
+      predictRisk: "जोखिम की भविष्यवाणी करें",
+      predicting: "भविष्यवाणी हो रही है...",
+      riskAssessment: "जोखिम मूल्यांकन",
+      diabetesRisk: "मधुमेह जोखिम",
+      hypertensionRisk: "उच्च रक्तचाप जोखिम",
+      cardiacRisk: "हृदय जोखिम",
+      overallRisk: "समग्र जोखिम",
+      bmi: "बीएमआई",
+      healthTips: "स्वास्थ्य सुझाव",
+      emergencyContacts: "आपातकालीन संपर्क",
+      onlineDoctors: "उपलब्ध ऑनलाइन डॉक्टर",
+      nearbyClinics: "निकटतम क्लीनिक",
+      bookConsultation: "परामर्श बुक करें",
+      call: "कॉल करें",
+      yes: "हाँ",
+      no: "नहीं"
+    }
+  }
+};
+
+i18n
+  .use(initReactI18next)
+  .init({
+    resources,
+    lng: 'en',
+    fallbackLng: 'en',
+    interpolation: {
+      escapeValue: false
+    }
+  });
+
+export default i18n;
